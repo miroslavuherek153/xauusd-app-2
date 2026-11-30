@@ -1,88 +1,102 @@
 {
-  "price": 3654.56,
+  "price": 3656.8,
   "change": 0,
   "changePct": 0,
-  "high24h": 3684.87,
-  "low24h": 3590.31,
-  "ask": 3654.56,
-  "bid": 3654.56,
-  "rsi": 60.7,
-  "ema20": 3644.7,
-  "ema50": 3619.1,
-  "ema200": 3631.0,
-  "macd": 12.27,
-  "atr": 11.6,
+  "high24h": 3703.98,
+  "low24h": 3647.14,
+  "ask": 3656.8,
+  "bid": 3656.8,
+  "rsi": 46.8,
+  "ema20": 3663.6,
+  "ema50": 3655.1,
+  "ema200": 3632.4,
+  "macd": 3.59,
+  "atr": 11.19,
   "signal": "BUY",
   "trend": "bullish",
-  "confidence": 86,
+  "confidence": 67,
   "resistance": [
-    3654.7,
-    3654.8,
-    3655.4
+    3658.8,
+    3659.4,
+    3659.8
   ],
   "support": [
+    3654.5,
     3654.4,
-    3654.2,
-    3654.1
+    3654.3
   ],
   "tf": {
     "1D": "bearish",
     "4H": "bullish",
     "1H": "bullish"
   },
-  "entry": 3654.56,
-  "sl": 3637.15,
-  "tp1": 3677.77,
-  "tp2": 3695.17,
+  "entry": 3656.8,
+  "sl": 3640.01,
+  "tp1": 3679.19,
+  "tp2": 3695.98,
   "rr": 1.3,
-  "sl_dist": 17.41,
-  "tp1_dist": 23.21,
-  "updated": "28.11.2026 01:56 UTC",
+  "sl_dist": 16.79,
+  "tp1_dist": 22.39,
+  "updated": "30.11.2026 05:36 UTC",
   "status": "ok",
   "source": "Twelve Data XAU/USD (spot)",
   "macro": [
     {
-      "t": "2026-11-23T09:45:00-05:00",
-      "title": "Flash Manufacturing PMI",
+      "t": "2026-12-01T10:00:00-05:00",
+      "title": "ISM Manufacturing PMI",
       "impact": "Medium",
-      "forecast": "54.5",
-      "previous": "56.0"
+      "forecast": "55.2",
+      "previous": "55.5"
     },
     {
-      "t": "2026-11-23T09:45:00-05:00",
-      "title": "Flash Services PMI",
+      "t": "2026-12-01T10:00:00-05:00",
+      "title": "JOLTS Job Openings",
       "impact": "Medium",
-      "forecast": "55.6",
-      "previous": "57.9"
+      "forecast": "7.49M",
+      "previous": "7.52M"
     },
     {
-      "t": "2026-11-24T10:00:00-05:00",
-      "title": "CB Consumer Confidence",
+      "t": "2026-12-03T10:00:00-05:00",
+      "title": "ISM Services PMI",
       "impact": "Medium",
-      "forecast": "92.4",
-      "previous": "91.7"
+      "forecast": "54.6",
+      "previous": "54.5"
     },
     {
-      "t": "2026-11-25T08:30:00-05:00",
-      "title": "Core PCE Price Index m/m",
+      "t": "2026-12-04T08:30:00-05:00",
+      "title": "Average Hourly Earnings m/m",
       "impact": "High",
       "forecast": "0.3%",
-      "previous": "0.3%"
+      "previous": "0.4%"
     },
     {
-      "t": "2026-11-25T08:30:00-05:00",
-      "title": "Prelim GDP q/q",
+      "t": "2026-12-04T08:30:00-05:00",
+      "title": "Non-Farm Employment Change",
       "impact": "High",
-      "forecast": "3.5%",
-      "previous": "3.4%"
+      "forecast": "92K",
+      "previous": "165K"
     },
     {
-      "t": "2026-11-25T08:30:00-05:00",
-      "title": "Prelim GDP Price Index q/q",
+      "t": "2026-12-04T08:30:00-05:00",
+      "title": "Unemployment Rate",
+      "impact": "High",
+      "forecast": "4.1%",
+      "previous": "4.1%"
+    },
+    {
+      "t": "2026-12-04T10:00:00-05:00",
+      "title": "Prelim UoM Consumer Sentiment",
       "impact": "Medium",
-      "forecast": "2.3%",
-      "previous": "2.3%"
+      "forecast": "53.1",
+      "previous": "51.0"
+    },
+    {
+      "t": "2026-12-04T10:00:00-05:00",
+      "title": "Prelim UoM Inflation Expectations",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "4.3%"
     }
   ],
-  "analysis": "XAUUSD 28.11.2026 01:56 UTC: cena $3654.56, nad EMA50 ($3619), RSI 61, MACD kladný, ATR $11.6. Indikátory převážně býčí (6/7 bodů). Jde o souhrn indikátorů, ne o ověřený obchodní signál."
+  "analysis": "XAUUSD 30.11.2026 05:36 UTC: cena $3656.80, nad EMA50 ($3655), RSI 47, MACD kladný, ATR $11.2. Indikátory převážně býčí (4/6 bodů). Jde o souhrn indikátorů, ne o ověřený obchodní signál."
 }
