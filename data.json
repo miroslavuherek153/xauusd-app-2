@@ -1,43 +1,43 @@
 {
-  "price": 3646.39,
+  "price": 3603.16,
   "change": 0,
   "changePct": 0,
-  "high24h": 3665.82,
-  "low24h": 3588.6,
-  "ask": 3646.39,
-  "bid": 3646.39,
-  "rsi": 53.5,
-  "ema20": 3635.3,
-  "ema50": 3642.0,
-  "ema200": 3626.3,
-  "macd": -3.84,
-  "atr": 17.67,
-  "signal": "BUY",
-  "trend": "bullish",
-  "confidence": 67,
+  "high24h": 3677.28,
+  "low24h": 3571.3,
+  "ask": 3603.16,
+  "bid": 3603.16,
+  "rsi": 45.6,
+  "ema20": 3608.0,
+  "ema50": 3624.1,
+  "ema200": 3616.5,
+  "macd": -12.06,
+  "atr": 15.96,
+  "signal": "SELL",
+  "trend": "bearish",
+  "confidence": 100,
   "resistance": [
-    3649.2,
-    3650.6,
-    3653.8
+    3603.5,
+    3604.5,
+    3605.6
   ],
   "support": [
-    3640.7,
-    3636.5,
-    3634.0
+    3600.1,
+    3598.3,
+    3597.5
   ],
   "tf": {
     "1D": "bearish",
-    "4H": "bullish",
-    "1H": "bullish"
+    "4H": "bearish",
+    "1H": "bearish"
   },
-  "entry": 3646.39,
-  "sl": 3619.89,
-  "tp1": 3681.72,
-  "tp2": 3708.22,
+  "entry": 3603.16,
+  "sl": 3627.1,
+  "tp1": 3571.24,
+  "tp2": 3547.3,
   "rr": 1.3,
-  "sl_dist": 26.5,
-  "tp1_dist": 35.33,
-  "updated": "01.12.2026 07:50 UTC",
+  "sl_dist": 23.94,
+  "tp1_dist": 31.92,
+  "updated": "02.12.2026 05:17 UTC",
   "status": "ok",
   "source": "Twelve Data XAU/USD (spot)",
   "macro": [
@@ -73,7 +73,7 @@
       "t": "2026-12-04T08:30:00-05:00",
       "title": "Non-Farm Employment Change",
       "impact": "High",
-      "forecast": "94K",
+      "forecast": "92K",
       "previous": "165K"
     },
     {
@@ -98,5 +98,5 @@
       "previous": "4.3%"
     }
   ],
-  "analysis": "XAUUSD 01.12.2026 07:50 UTC: cena $3646.39, nad EMA50 ($3642), RSI 54, MACD záporný, ATR $17.7. Indikátory převážně býčí (4/6 bodů). Jde o souhrn indikátorů, ne o ověřený obchodní signál."
+  "analysis": "XAUUSD 02.12.2026 05:17 UTC: cena $3603.16, pod EMA50 ($3624), RSI 46, MACD záporný, ATR $16.0. Indikátory převážně medvědí (6/6 bodů). Jde o souhrn indikátorů, ne o ověřený obchodní signál."
 }
