@@ -1,102 +1,109 @@
 {
-  "price": 3790.52,
+  "price": 3763.01,
   "change": 0,
   "changePct": 0,
-  "high24h": 3793.34,
-  "low24h": 3631.08,
-  "ask": 3790.52,
-  "bid": 3790.52,
-  "rsi": 70.9,
-  "ema20": 3757.2,
-  "ema50": 3722.4,
-  "ema200": 3661.7,
-  "macd": 26.65,
-  "atr": 13.92,
-  "signal": "BUY",
-  "trend": "bullish",
+  "high24h": 3823.65,
+  "low24h": 3755.39,
+  "ask": 3763.01,
+  "bid": 3763.01,
+  "rsi": 35.2,
+  "ema20": 3782.5,
+  "ema50": 3778.1,
+  "ema200": 3710.8,
+  "macd": -5.05,
+  "atr": 9.31,
+  "signal": "SELL",
+  "trend": "bearish",
   "confidence": 86,
   "resistance": [
-    3790.6,
-    3793.2,
-    3793.3
+    3770.6,
+    3772.0,
+    3776.6
   ],
   "support": [
-    3790.4,
-    3790.2,
-    3781.4
+    3762.7,
+    3762.6,
+    3761.6
   ],
   "tf": {
     "1D": "bearish",
     "4H": "bullish",
-    "1H": "bullish"
+    "1H": "bearish"
   },
-  "entry": 3790.52,
-  "sl": 3769.64,
-  "tp1": 3818.36,
-  "tp2": 3839.24,
+  "entry": 3763.01,
+  "sl": 3776.97,
+  "tp1": 3744.4,
+  "tp2": 3730.44,
   "rr": 1.3,
-  "sl_dist": 20.88,
-  "tp1_dist": 27.84,
-  "updated": "05.12.2026 03:43 UTC",
+  "sl_dist": 13.96,
+  "tp1_dist": 18.61,
+  "updated": "07.12.2026 05:38 UTC",
   "status": "ok",
   "source": "Twelve Data XAU/USD (spot)",
   "macro": [
     {
-      "t": "2026-12-01T10:00:00-05:00",
-      "title": "ISM Manufacturing PMI",
-      "impact": "Medium",
-      "forecast": "55.0",
-      "previous": "55.5"
-    },
-    {
-      "t": "2026-12-01T10:00:00-05:00",
-      "title": "JOLTS Job Openings",
-      "impact": "Medium",
-      "forecast": "7.44M",
-      "previous": "7.52M"
-    },
-    {
-      "t": "2026-12-03T10:00:00-05:00",
-      "title": "ISM Services PMI",
-      "impact": "Medium",
-      "forecast": "54.6",
-      "previous": "54.5"
-    },
-    {
-      "t": "2026-12-04T08:30:00-05:00",
-      "title": "Average Hourly Earnings m/m",
+      "t": "2026-12-09T14:00:00-05:00",
+      "title": "Federal Funds Rate",
       "impact": "High",
-      "forecast": "0.3%",
+      "forecast": "4.25%",
+      "previous": "4.00%"
+    },
+    {
+      "t": "2026-12-09T14:00:00-05:00",
+      "title": "FOMC Economic Projections",
+      "impact": "High",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "t": "2026-12-09T14:00:00-05:00",
+      "title": "FOMC Statement",
+      "impact": "High",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "t": "2026-12-09T14:30:00-05:00",
+      "title": "FOMC Press Conference",
+      "impact": "High",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "t": "2026-12-10T08:30:00-05:00",
+      "title": "Core CPI m/m",
+      "impact": "High",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "t": "2026-12-10T08:30:00-05:00",
+      "title": "Core CPI y/y",
+      "impact": "High",
+      "forecast": "2.9%",
+      "previous": "2.6%"
+    },
+    {
+      "t": "2026-12-10T08:30:00-05:00",
+      "title": "CPI m/m",
+      "impact": "High",
+      "forecast": "-0.1%",
       "previous": "0.4%"
     },
     {
-      "t": "2026-12-04T08:30:00-05:00",
-      "title": "Non-Farm Employment Change",
+      "t": "2026-12-10T08:30:00-05:00",
+      "title": "CPI y/y",
       "impact": "High",
-      "forecast": "92K",
-      "previous": "165K"
+      "forecast": "3.7%",
+      "previous": "3.7%"
     },
     {
-      "t": "2026-12-04T08:30:00-05:00",
-      "title": "Unemployment Rate",
-      "impact": "High",
-      "forecast": "4.1%",
-      "previous": "4.1%"
-    },
-    {
-      "t": "2026-12-04T10:00:00-05:00",
-      "title": "Prelim UoM Consumer Sentiment",
-      "impact": "Medium",
-      "forecast": "53.4",
-      "previous": "51.0"
-    },
-    {
-      "t": "2026-12-04T10:00:00-05:00",
-      "title": "Prelim UoM Inflation Expectations",
+      "t": "2026-12-11T14:00:00-05:00",
+      "title": "FOMC Member Waller Speaks",
       "impact": "Medium",
       "forecast": "",
-      "previous": "4.3%"
+      "previous": ""
     }
   ],
-  "analysis": "XAUUSD 05.12.2026 03:43 UTC: cena $3790.52, nad EMA50 ($3722), RSI 71, MACD kladný, ATR $13.9. Indikátory převážně býčí (6/7 bodů). Jde o souhrn indikátorů, ne o ověřený obchodní signál."
+  "analysis": "XAUUSD 07.12.2026 05:38 UTC: cena $3763.01, pod EMA50 ($3778), RSI 35, MACD záporný, ATR $9.3. Indikátory převážně medvědí (6/7 bodů). Jde o souhrn indikátorů, ne o ověřený obchodní signál."
 }
