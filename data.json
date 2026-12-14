@@ -1,116 +1,95 @@
 {
-  "price": 3729.07,
+  "price": 3689.17,
   "change": 0,
   "changePct": 0,
-  "high24h": 3739.52,
-  "low24h": 3646.97,
-  "ask": 3729.07,
-  "bid": 3729.07,
-  "rsi": 55.2,
-  "ema20": 3721.4,
-  "ema50": 3727.3,
-  "ema200": 3731.1,
-  "macd": 4.25,
-  "atr": 11.73,
-  "signal": "BUY",
-  "trend": "bullish",
-  "confidence": 71,
+  "high24h": 3749.85,
+  "low24h": 3676.47,
+  "ask": 3689.17,
+  "bid": 3689.17,
+  "rsi": 30.3,
+  "ema20": 3708.9,
+  "ema50": 3719.0,
+  "ema200": 3730.4,
+  "macd": -10.46,
+  "atr": 9.75,
+  "signal": "SELL",
+  "trend": "bearish",
+  "confidence": 100,
   "resistance": [
-    3729.2,
-    3729.3,
-    3730.0
+    3692.8,
+    3695.1,
+    3697.7
   ],
   "support": [
-    3728.9,
-    3728.1,
-    3727.6
+    3687.7,
+    3678.4,
+    3676.5
   ],
   "tf": {
     "1D": "bearish",
     "4H": "bearish",
-    "1H": "bullish"
+    "1H": "bearish"
   },
-  "entry": 3729.07,
-  "sl": 3711.47,
-  "tp1": 3752.53,
-  "tp2": 3770.13,
+  "entry": 3689.17,
+  "sl": 3703.79,
+  "tp1": 3669.68,
+  "tp2": 3655.07,
   "rr": 1.3,
-  "sl_dist": 17.6,
-  "tp1_dist": 23.46,
-  "updated": "12.12.2026 04:56 UTC",
+  "sl_dist": 14.62,
+  "tp1_dist": 19.49,
+  "updated": "14.12.2026 11:54 UTC",
   "status": "ok",
   "source": "Twelve Data XAU/USD (spot)",
   "macro": [
     {
-      "t": "2026-12-08T09:30:00-05:00",
-      "title": "Treasury Sec Bessent Speaks",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "t": "2026-12-09T14:00:00-05:00",
-      "title": "Federal Funds Rate",
-      "impact": "High",
-      "forecast": "4.25%",
-      "previous": "4.00%"
-    },
-    {
-      "t": "2026-12-09T14:00:00-05:00",
-      "title": "FOMC Economic Projections",
-      "impact": "High",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "t": "2026-12-09T14:00:00-05:00",
-      "title": "FOMC Statement",
-      "impact": "High",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "t": "2026-12-09T14:30:00-05:00",
-      "title": "FOMC Press Conference",
-      "impact": "High",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "t": "2026-12-10T08:30:00-05:00",
-      "title": "Core CPI m/m",
+      "t": "2026-12-15T08:30:00-05:00",
+      "title": "Core PPI m/m",
       "impact": "High",
       "forecast": "0.2%",
       "previous": "0.3%"
     },
     {
-      "t": "2026-12-10T08:30:00-05:00",
-      "title": "Core CPI y/y",
+      "t": "2026-12-15T08:30:00-05:00",
+      "title": "PPI m/m",
       "impact": "High",
-      "forecast": "2.9%",
-      "previous": "2.6%"
+      "forecast": "-0.2%",
+      "previous": "0.3%"
     },
     {
-      "t": "2026-12-10T08:30:00-05:00",
-      "title": "CPI m/m",
+      "t": "2026-12-16T08:30:00-05:00",
+      "title": "Core Retail Sales m/m",
       "impact": "High",
       "forecast": "-0.1%",
-      "previous": "0.4%"
+      "previous": "0.6%"
     },
     {
-      "t": "2026-12-10T08:30:00-05:00",
-      "title": "CPI y/y",
+      "t": "2026-12-16T08:30:00-05:00",
+      "title": "Retail Sales m/m",
       "impact": "High",
-      "forecast": "3.7%",
-      "previous": "3.7%"
+      "forecast": "0.0%",
+      "previous": "0.2%"
     },
     {
-      "t": "2026-12-11T14:00:00-05:00",
-      "title": "FOMC Member Waller Speaks",
+      "t": "2026-12-17T08:30:00-05:00",
+      "title": "Philly Fed Manufacturing Index",
+      "impact": "Medium",
+      "forecast": "11.8",
+      "previous": "6.3"
+    },
+    {
+      "t": "2026-12-18T10:00:00-05:00",
+      "title": "Revised UoM Consumer Sentiment",
+      "impact": "Medium",
+      "forecast": "55.8",
+      "previous": "55.7"
+    },
+    {
+      "t": "2026-12-18T10:00:00-05:00",
+      "title": "Revised UoM Inflation Expectations",
       "impact": "Medium",
       "forecast": "",
-      "previous": ""
+      "previous": "3.5%"
     }
   ],
-  "analysis": "XAUUSD 12.12.2026 04:56 UTC: cena $3729.07, nad EMA50 ($3727), RSI 55, MACD kladný, ATR $11.7. Indikátory převážně býčí (5/7 bodů). Jde o souhrn indikátorů, ne o ověřený obchodní signál."
+  "analysis": "XAUUSD 14.12.2026 11:54 UTC: cena $3689.17, pod EMA50 ($3719), RSI 30, MACD záporný, ATR $9.7. Indikátory převážně medvědí (7/7 bodů). Jde o souhrn indikátorů, ne o ověřený obchodní signál."
 }
