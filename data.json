@@ -1,43 +1,43 @@
 {
-  "price": 3689.17,
+  "price": 3700.43,
   "change": 0,
   "changePct": 0,
-  "high24h": 3749.85,
-  "low24h": 3676.47,
-  "ask": 3689.17,
-  "bid": 3689.17,
-  "rsi": 30.3,
-  "ema20": 3708.9,
-  "ema50": 3719.0,
-  "ema200": 3730.4,
-  "macd": -10.46,
-  "atr": 9.75,
-  "signal": "SELL",
-  "trend": "bearish",
-  "confidence": 100,
+  "high24h": 3717.33,
+  "low24h": 3654.13,
+  "ask": 3700.43,
+  "bid": 3700.43,
+  "rsi": 54.6,
+  "ema20": 3691.0,
+  "ema50": 3699.3,
+  "ema200": 3727.3,
+  "macd": 0.95,
+  "atr": 12.66,
+  "signal": "BUY",
+  "trend": "bullish",
+  "confidence": 67,
   "resistance": [
-    3692.8,
-    3695.1,
-    3697.7
+    3701.0,
+    3704.0,
+    3704.4
   ],
   "support": [
-    3687.7,
-    3678.4,
-    3676.5
+    3699.9,
+    3699.3,
+    3696.7
   ],
   "tf": {
     "1D": "bearish",
     "4H": "bearish",
-    "1H": "bearish"
+    "1H": "bullish"
   },
-  "entry": 3689.17,
-  "sl": 3703.79,
-  "tp1": 3669.68,
-  "tp2": 3655.07,
+  "entry": 3700.43,
+  "sl": 3681.43,
+  "tp1": 3725.75,
+  "tp2": 3744.75,
   "rr": 1.3,
-  "sl_dist": 14.62,
-  "tp1_dist": 19.49,
-  "updated": "14.12.2026 11:54 UTC",
+  "sl_dist": 18.99,
+  "tp1_dist": 25.33,
+  "updated": "15.12.2026 09:17 UTC",
   "status": "ok",
   "source": "Twelve Data XAU/USD (spot)",
   "macro": [
@@ -52,7 +52,7 @@
       "t": "2026-12-15T08:30:00-05:00",
       "title": "PPI m/m",
       "impact": "High",
-      "forecast": "-0.2%",
+      "forecast": "-0.1%",
       "previous": "0.3%"
     },
     {
@@ -73,7 +73,7 @@
       "t": "2026-12-17T08:30:00-05:00",
       "title": "Philly Fed Manufacturing Index",
       "impact": "Medium",
-      "forecast": "11.8",
+      "forecast": "12.3",
       "previous": "6.3"
     },
     {
@@ -91,5 +91,5 @@
       "previous": "3.5%"
     }
   ],
-  "analysis": "XAUUSD 14.12.2026 11:54 UTC: cena $3689.17, pod EMA50 ($3719), RSI 30, MACD záporný, ATR $9.7. Indikátory převážně medvědí (7/7 bodů). Jde o souhrn indikátorů, ne o ověřený obchodní signál."
+  "analysis": "XAUUSD 15.12.2026 09:17 UTC: cena $3700.43, nad EMA50 ($3699), RSI 55, MACD kladný, ATR $12.7. Indikátory převážně býčí (4/6 bodů). Jde o souhrn indikátorů, ne o ověřený obchodní signál."
 }
