@@ -1,74 +1,52 @@
 {
-  "price": 3639.68,
+  "price": 3590.05,
   "change": 0,
   "changePct": 0,
-  "high24h": 3646.44,
-  "low24h": 3636.65,
-  "ask": 3639.68,
-  "bid": 3639.68,
-  "rsi": 55.0,
-  "ema20": 3639.4,
-  "ema50": 3635.0,
-  "ema200": 3642.3,
-  "macd": 0.93,
-  "atr": 3.24,
-  "signal": "BUY",
-  "trend": "bullish",
-  "confidence": 67,
+  "high24h": 3642.91,
+  "low24h": 3585.39,
+  "ask": 3590.05,
+  "bid": 3590.05,
+  "rsi": 20.7,
+  "ema20": 3622.7,
+  "ema50": 3631.1,
+  "ema200": 3640.1,
+  "macd": -10.16,
+  "atr": 7.75,
+  "signal": "SELL",
+  "trend": "bearish",
+  "confidence": 100,
   "resistance": [
-    3639.9,
-    3640.0,
-    3640.1
+    3590.4,
+    3596.7,
+    3619.6
   ],
   "support": [
-    3639.6,
-    3639.5,
-    3639.4
+    3585.8,
+    3585.4
   ],
   "tf": {
     "1D": "bearish",
     "4H": "bearish",
-    "1H": "bullish"
+    "1H": "bearish"
   },
-  "entry": 3639.68,
-  "sl": 3634.81,
-  "tp1": 3646.16,
-  "tp2": 3651.03,
+  "entry": 3590.05,
+  "sl": 3601.69,
+  "tp1": 3574.55,
+  "tp2": 3562.91,
   "rr": 1.3,
-  "sl_dist": 4.87,
-  "tp1_dist": 6.49,
-  "updated": "25.12.2026 23:56 UTC",
+  "sl_dist": 11.63,
+  "tp1_dist": 15.51,
+  "updated": "28.12.2026 04:12 UTC",
   "status": "ok",
   "source": "Twelve Data XAU/USD (spot)",
   "macro": [
     {
-      "t": "2026-12-22T10:00:00-05:00",
-      "title": "CB Consumer Confidence",
-      "impact": "Medium",
-      "forecast": "101.6",
-      "previous": "103.3"
-    },
-    {
-      "t": "2026-12-23T08:30:00-05:00",
-      "title": "Core PCE Price Index m/m",
+      "t": "2026-12-30T14:00:00-05:00",
+      "title": "FOMC Meeting Minutes",
       "impact": "High",
-      "forecast": "0.2%",
-      "previous": "0.3%"
-    },
-    {
-      "t": "2026-12-23T08:30:00-05:00",
-      "title": "Final GDP q/q",
-      "impact": "High",
-      "forecast": "4.3%",
-      "previous": "4.3%"
-    },
-    {
-      "t": "2026-12-23T08:30:00-05:00",
-      "title": "Final GDP Price Index q/q",
-      "impact": "Medium",
-      "forecast": "1.9%",
-      "previous": "1.9%"
+      "forecast": "",
+      "previous": ""
     }
   ],
-  "analysis": "XAUUSD 25.12.2026 23:56 UTC: cena $3639.68, nad EMA50 ($3635), RSI 55, MACD kladný, ATR $3.2. Indikátory převážně býčí (4/6 bodů). Jde o souhrn indikátorů, ne o ověřený obchodní signál."
+  "analysis": "XAUUSD 28.12.2026 04:12 UTC: cena $3590.05, pod EMA50 ($3631), RSI 21, MACD záporný, ATR $7.8. Indikátory převážně medvědí (7/7 bodů). Jde o souhrn indikátorů, ne o ověřený obchodní signál."
 }
