@@ -1,43 +1,43 @@
 {
-  "price": 3562.13,
+  "price": 3571.85,
   "change": 0,
   "changePct": 0,
-  "high24h": 3578.33,
+  "high24h": 3593.63,
   "low24h": 3509.26,
-  "ask": 3562.13,
-  "bid": 3562.13,
-  "rsi": 54.9,
-  "ema20": 3553.2,
-  "ema50": 3558.4,
-  "ema200": 3596.2,
-  "macd": 4.91,
-  "atr": 14.68,
+  "ask": 3571.85,
+  "bid": 3571.85,
+  "rsi": 56.5,
+  "ema20": 3560.7,
+  "ema50": 3560.5,
+  "ema200": 3593.8,
+  "macd": 6.68,
+  "atr": 15.86,
   "signal": "BUY",
   "trend": "bullish",
-  "confidence": 67,
+  "confidence": 71,
   "resistance": [
-    3565.8,
-    3566.8,
-    3567.1
+    3571.9,
+    3572.3,
+    3573.0
   ],
   "support": [
-    3561.9,
-    3560.4,
-    3559.7
+    3571.4,
+    3571.0,
+    3569.3
   ],
   "tf": {
     "1D": "bearish",
     "4H": "bearish",
     "1H": "bullish"
   },
-  "entry": 3562.13,
-  "sl": 3540.11,
-  "tp1": 3591.48,
-  "tp2": 3613.5,
+  "entry": 3571.85,
+  "sl": 3548.05,
+  "tp1": 3603.57,
+  "tp2": 3627.36,
   "rr": 1.3,
-  "sl_dist": 22.02,
-  "tp1_dist": 29.36,
-  "updated": "31.12.2026 10:08 UTC",
+  "sl_dist": 23.79,
+  "tp1_dist": 31.72,
+  "updated": "31.12.2026 17:51 UTC",
   "status": "ok",
   "source": "Twelve Data XAU/USD (spot)",
   "macro": [
@@ -56,5 +56,5 @@
       "previous": ""
     }
   ],
-  "analysis": "XAUUSD 31.12.2026 10:08 UTC: cena $3562.13, nad EMA50 ($3558), RSI 55, MACD kladný, ATR $14.7. Indikátory převážně býčí (4/6 bodů). Jde o souhrn indikátorů, ne o ověřený obchodní signál."
+  "analysis": "XAUUSD 31.12.2026 17:51 UTC: cena $3571.85, nad EMA50 ($3561), RSI 56, MACD kladný, ATR $15.9. Indikátory převážně býčí (5/7 bodů). Jde o souhrn indikátorů, ne o ověřený obchodní signál."
 }
